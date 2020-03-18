@@ -1,0 +1,1 @@
+Foursquare queries will be used to acquire data 
