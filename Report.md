@@ -16,7 +16,16 @@ The result would be presented to user in the form of an address of the center of
 
 ### Data sources
 
-For building recommendation system I used primarily Foursquare location data 
+User should enter his/her present (or departure) address and the city he/she is about to relocate to. System is not limited to any geographical location, the only limitation is the amount of information in Foursquare base. 
+
+Geographical coordinates of user's home will be acquired using Nominatim Geocoder. 
+
+Then Foursquare queries will be used to acquire data on venues surrouding given location and build a dataset to perform collaborative filtering to figure out the perfect location for our user to move to.
+
+
+
+
+Finally reverse geocoder will provide an address of the location (based on it's coordinates) that was choosen as the most suitable for relocation.
 
 ### Data preparation
 
