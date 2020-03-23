@@ -1,5 +1,9 @@
 ### Introduction/Business Problem
 
+According to the latest information published by the U.S. Census Bureau the percentage of people that move every year equates to 14% of the population (or roughly 40 million). According to U.N. data the number of international migrants worldwide has continued to grow over the past seventeen years, reaching 258 million in 2017, up from 248 million in 2015, 220 million in 2010, 191 million in 2005 and 173 million in 2000. These people relocating in search of new jobs, career opportunities etc. They leave their neighbourhoods they are used to and come to mostly unknown places.
+
+How can we make relocations more comfortable to reduce inevitable stress of coming to a new city andmake people fill people as much at home as possible? This will surely be useful for their productivily, health and wellbeing. 
+
 Imagine you want to move to another city to join a team of Data Scientists working on a project of your dreams (imagine there's no cononavirus quarantines either). You like the neighbourhood you live in and you want to have similar set of venues (shops, caffees etc.) around your new home. So, where it should be? In what neighbourhood should you look for an apartment to rent when you come to your new city?
 
 Well, the answer can be obtained using the recommendation system 'There's No Place Like Home'. 
